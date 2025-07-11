@@ -1,0 +1,14 @@
+<% if authenticated? %>
+<div><%= link_to "New Product", new_product_path %></div>
+<hr />
+<% end %>
+
+<h1><%= t ".title" %></h1>
+
+<div id="products">
+    <% @products.each do |product| %>
+    <div>
+        <%= link_to product.name, product %>
+    </div>
+    <% end %>
+</div>
